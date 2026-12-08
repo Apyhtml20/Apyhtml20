@@ -1,142 +1,46 @@
 <div align="center">
 
 ```
-╔══════════════════════════════════════════════════════════════════════╗
-║                                                                      ║
-║   ██╗  ██╗██╗ ██████╗██╗  ██╗ █████╗ ███╗   ███╗                     ║
- ║   ██║  ██║██║██╔════╝██║  ██║██╔══██╗████╗ ████║                     ║ 
-║   ███████║██║██║     ███████║███████║██╔████╔██║                     ║
-║   ██╔══██║██║██║     ██╔══██║██╔══██║██║╚██╔╝██║                     ║
-║   ██║  ██║██║╚██████╗██║  ██║██║  ██║██║ ╚═╝ ██║                     ║
-║   ╚═╝  ╚═╝╚═╝ ╚═════╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝     ╚═╝                     ║
-║                                                                      ║
-║         Software & AI Engineer Student                               ║
-║                  @ENSA Oujda                                         ║
-╚══════════════════════════════════════════════════════════════════════╝
+██╗  ██╗██╗ ██████╗██╗  ██╗ █████╗ ███╗   ███╗
+██║  ██║██║██╔════╝██║  ██║██╔══██╗████╗ ████║
+███████║██║██║     ███████║███████║██╔████╔██║
+██╔══██║██║██║     ██╔══██║██╔══██║██║╚██╔╝██║
+██║  ██║██║╚██████╗██║  ██║██║  ██║██║ ╚═╝ ██║
+╚═╝  ╚═╝╚═╝ ╚═════╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝     ╚═╝
 ```
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=600&height=50&lines=Engineering+Software+that+Thinks+%F0%9F%A7%A0;C%2B%2B+%7C+Python+%7C+AI+%7C+Systems+%F0%9F%94%A7;Student+%40+ENSA+Oujda+%F0%9F%8E%93;Building+the+Future%2C+One+Commit+at+a+Time+%F0%9F%9A%80" alt="Typing SVG" />
+# Hicham Abadour
 
-<br/>
+**Computer Engineering Student at ENSA Oujda**  
+Software Engineering · Artificial Intelligence
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hicham-abadour-2166ba99/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hicham.abadour.23@ump.ac.ma)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Apyhtml20)
-[![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/ApyHTML19)
-[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/hichamabadour)
-<br/>
-<br/>
-
-![divider](https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif)
-
-</div>
-🚀 About Me
-
-> *"The best way to predict the future is to engineer it."*
-
-I'm **Hicham Abadour**, a Software & AI Engineering student at **ENSA Oujda**, passionate about exploring the frontiers of Artificial Intelligence.
-
-- 🔭 Currently building projects at the intersection of **AI & Systems**
-- 🌱 Deepening expertise and learning about **Deep Learning**, **LLM Architectures** & **System Architectures**
-- 💡 Always curious, always iterating
-- ☕ Powered by coffee & compiler errors
----
-
-## 🛠️ Tech Stack & Tools
-
-<div align="center">
-
-### 💻 Languages
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-### 🤖 AI / ML
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-
-### 🌐 Web & Frameworks
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![LARAVEL](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-### ⚙️ Tools & Platforms
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)
-
-</div> 
-
-## 📈 Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Apyhtml20&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FFFFFF&area=true&hide_border=true" alt="Contribution Graph" />
+[LinkedIn](https://www.linkedin.com/in/hicham-abadour-2166ba99/) · [Email](mailto:hicham.abadour.23@ump.ac.ma) · [Hugging Face](https://huggingface.co/ApyHTML19) · [Kaggle](https://www.kaggle.com/hichamabadour)
 
 </div>
 
----
+## About me
 
-## 🎯 Current Focus
+I’m Hicham, a computer engineering student at ENSA Oujda. Studying data structures made me pay attention to a choice I used to make almost by habit: how to represent information in code. That choice affects which operations are easy, which are expensive, and what happens when the requirements change. I enjoy getting to the point where I can explain why I made it.
 
-```
-┌─────────────────────────────────────────────────────────────────────┐
-│                         2025 Learning Path                          │
-├───────────────────────┬─────────────────────┬───────────────────────┤
-│  🧠 Deep Learning     │  ⚙️ Systems Design │  🏗️ Architecture      │
-│  ─────────────────    │  ─────────────────  │  ──────────────────   │
-│  • Neural Networks    │  • Monolithic       │  • CPU Architecture    │
-│  • Transformers       │  • Microservices    │  • GPU Architecture   │
-│  • Machine Learning   │  • API Design       │  • CUDA               │
-└───────────────────────┴─────────────────────┴───────────────────────┘
-```
+That curiosity is also what draws me to AI. When a model gets something right, I want to understand what it picked up from the data. When it gets something wrong, I want to know which examples expose the problem and how that mistake would affect the person using the software.
 
----
+## How I work
 
-## 💡 Random Dev Quote
+I usually start with a small version I can run and understand. When something behaves unexpectedly, I try to trace it back to a specific decision: how I represented the data, what I assumed about the input, or what I expected the system to do.
 
-<div align="center">
+A good design, to me, is one I can come back to a month later and still understand well enough to change. That’s what I’m learning to do at ENSA Oujda, both in software engineering and in AI.
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev Quote" />
+## What I work with
 
-</div>
+| Area | Technologies |
+| --- | --- |
+| Programming | C++, Python, Java, SQL |
+| AI and machine learning | PyTorch, TensorFlow, scikit-learn, NumPy, pandas |
+| Web and backend | Spring Boot, , PHP |
+| Tools and systems | Git, Linux, Docker, CMake |
 
----
+I’m currently learning more about deep learning, transformer architectures, and GPU computing.
 
-## 🤝 Let's Connect!
+## GitHub activity
 
-<div align="center">
-
-<p>I'm always open to interesting conversations, collaboration on projects, and new opportunities!</p>
-
-[![LinkedIn](https://img.shields.io/badge/Let's_Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hicham-abadour-2166ba99/)
-[![Email](https://img.shields.io/badge/Send_Me_an_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hicham.abadour.23@ump.ac.ma)
-
-<br/>
-
-*"Code is like humor. When you have to explain it, it's bad."*
-
-</div>
-
-![divider](https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif)
-
-<div align="center">
-
-```
-  ╔═══════════════════════════════════════════════════════╗
-  ║   Thanks for visiting! Let's build something great.   ║
-  ║          — Hicham Abadour  @Apyhtml20  🚀             ║
-  ╚═══════════════════════════════════════════════════════╝
-```
-
-*"Code is like humor. When you have to explain it, it's bad."*
-
-</div>
+[![Contribution graph for Apyhtml20](https://github-readme-activity-graph.vercel.app/graph?username=Apyhtml20&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FFFFFF&area=true&hide_border=true)](https://github.com/Apyhtml20)
