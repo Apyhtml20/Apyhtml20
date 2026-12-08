@@ -41,9 +41,12 @@ A good design, to me, is one I can come back to a month later and still understa
 
 I’m currently learning more about deep learning, transformer architectures, and GPU computing.
 
-## GitHub activity
+## Contribution activity
 
-## Contributions
+### GitHub · Last 31 days
 
-- [GitHub — Apyhtml20](https://github.com/Apyhtml20#contribution-activity)
-- [Hugging Face — ApyHTML19](https://huggingface.co/ApyHTML19)
+[![GitHub contribution curve](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Apyhtml20&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FFFFFF&area=true&hide_border=true)](https://github.com/Apyhtml20)
+
+### Hugging Face · Public repository commits over the last 31 days
+
+[![Hugging Face contribution curve](./assets/huggingface-activity.svg)](https://huggingface.co/ApyHTML19/activity/all)
