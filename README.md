@@ -34,13 +34,16 @@ A good design, to me, is one I can come back to a month later and still understa
 
 | Area | Technologies |
 | --- | --- |
-| Programming | C++, Python, Java, SQL |
+| Programming | C++/Cuda , Python, Java, SQL |
 | AI and machine learning | PyTorch, TensorFlow, scikit-learn, NumPy, pandas |
-| Web and backend | Spring Boot, , PHP |
-| Tools and systems | Git, Linux, Docker, CMake |
+| Web and backend | Spring Boot, Angular |
+| Tools and systems | Git, Linux, Docker, k8s, vLLM, CMake |
 
 I’m currently learning more about deep learning, transformer architectures, and GPU computing.
 
 ## GitHub activity
 
-[![Contribution graph for Apyhtml20](https://github-readme-activity-graph.vercel.app/graph?username=Apyhtml20&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FFFFFF&area=true&hide_border=true)](https://github.com/Apyhtml20)
+## Contributions
+
+- [GitHub — Apyhtml20](https://github.com/Apyhtml20#contribution-activity)
+- [Hugging Face — ApyHTML19](https://huggingface.co/ApyHTML19)
