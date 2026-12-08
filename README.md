@@ -11,8 +11,8 @@
 
 # Hicham Abadour
 
-**Computer Engineering Student at ENSA Oujda**  
-Software Engineering · Artificial Intelligence
+**AI & Software Student at ENSA Oujda**  
+
 
 [LinkedIn](https://www.linkedin.com/in/hicham-abadour-2166ba99/) · [Email](mailto:hicham.abadour.23@ump.ac.ma) · [Hugging Face](https://huggingface.co/ApyHTML19) · [Kaggle](https://www.kaggle.com/hichamabadour)
 
